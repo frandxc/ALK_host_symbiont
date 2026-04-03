@@ -1,0 +1,35 @@
+# Reference genomes & indices (too large, re-downloadable from NCBI)
+03_reference/downloads/
+03_reference/salmon_index/
+03_reference/joint_reference.fa
+03_reference/logs/
+
+# Raw quantification output (re-generatable from scripts)
+04_quant/
+
+# DESeq2 binary objects (re-generatable)
+05_deseq2/**/*.rds
+
+# Large annotation databases
+07_annotation/*.dmnd
+07_annotation/amil_gene2go.tsv
+07_annotation/xm_to_geneid_product.tsv
+07_annotation/amil_vs_swissprot.tsv
+
+# Logs
+logs/
+
+# Large sequence files
+*.fna
+*.faa
+*.fa
+*.gz
+*.zip
+
+# Salmon index binaries
+*.bin
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

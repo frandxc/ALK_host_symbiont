@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="900" height="600" viewBox="0 0 900 600">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+    <marker id="arrow_red" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#D62728"/>
+    </marker>
+    <marker id="arrow_blue" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1F77B4"/>
+    </marker>
+    <marker id="blunt" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto">
+      <line x1="10" y1="0" x2="10" y2="10" stroke="#555" stroke-width="2"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="600" fill="#F8F9FA"/>
+
+  <!-- Title -->
+  <text x="450" y="35" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="#222">
+    Proposed mechanisms of Ca2+ independent effects in coral under alkalinization
+  </text>
+
+  <!-- ========== Ca2+ Box ========== -->
+  <rect x="370" y="70" width="160" height="55" rx="12" fill="#D62728" opacity="0.85"/>
+  <text x="450" y="98" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="white">Ca2+ addition</text>
+  <text x="450" y="116" text-anchor="middle" font-family="Arial" font-size="11" fill="#FFE0E0">(CaOH2 vs NaOH)</text>
+
+  <!-- ========== CO2 Box ========== -->
+  <rect x="50" y="70" width="160" height="55" rx="12" fill="#EE854A" opacity="0.85"/>
+  <text x="130" y="98" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="white">CO2 acidification</text>
+  <text x="130" y="116" text-anchor="middle" font-family="Arial" font-size="11" fill="#FFF0E0">(1,356 DEGs)</text>
+
+  <!-- ========== pH Box ========== -->
+  <rect x="690" y="70" width="160" height="55" rx="12" fill="#6ACC65" opacity="0.85"/>
+  <text x="770" y="98" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="white">Alkalinization</text>
+  <text x="770" y="116" text-anchor="middle" font-family="Arial" font-size="11" fill="#E0FFE0">(NaOH, pH only)</text>
+
+  <!-- ========== Downstream modules ========== -->
+  <!-- Ion transport -->
+  <rect x="50" y="220" width="175" height="70" rx="8" fill="#AEC7E8" stroke="#1F77B4" stroke-width="1.5"/>
+  <text x="138" y="248" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#1F3A6E">Ion Transport /</text>
+  <text x="138" y="266" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#1F3A6E">Ca2+ Signaling</text>
+  <text x="138" y="283" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">calmodulin, pumps, channels</text>
+
+  <!-- ECM -->
+  <rect x="250" y="220" width="175" height="70" rx="8" fill="#FFBB78" stroke="#EE8A00" stroke-width="1.5"/>
+  <text x="338" y="248" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#5C3A00">ECM Remodeling</text>
+  <text x="338" y="266" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">collagen, MMP, fibrillin</text>
+  <text x="338" y="283" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">integrin, laminin</text>
+
+  <!-- Calcification -->
+  <rect x="450" y="220" width="175" height="70" rx="8" fill="#C5B0D5" stroke="#7B4F96" stroke-width="1.5"/>
+  <text x="538" y="248" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#3A1B5C">Calcification /</text>
+  <text x="538" y="266" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#3A1B5C">Biomineralization</text>
+  <text x="538" y="283" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">carbonic anhydrase, SAARP</text>
+
+  <!-- Stress / Oxidative -->
+  <rect x="650" y="220" width="200" height="70" rx="8" fill="#F7B6D2" stroke="#C43060" stroke-width="1.5"/>
+  <text x="750" y="248" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#5C0020">Stress Response /</text>
+  <text x="750" y="266" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#5C0020">Oxidative Stress</text>
+  <text x="750" y="283" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">HSP, catalase, glutathione</text>
+
+  <!-- Arrows from Ca2+ -->
+  <line x1="420" y1="125" x2="170" y2="220" stroke="#D62728" stroke-width="2" marker-end="url(#arrow_red)" stroke-dasharray="4,2"/>
+  <line x1="440" y1="125" x2="345" y2="220" stroke="#D62728" stroke-width="2.5" marker-end="url(#arrow_red)"/>
+  <line x1="460" y1="125" x2="525" y2="220" stroke="#D62728" stroke-width="2.5" marker-end="url(#arrow_red)"/>
+  <line x1="480" y1="125" x2="720" y2="220" stroke="#D62728" stroke-width="2" marker-end="url(#arrow_red)" stroke-dasharray="4,2"/>
+
+  <!-- CO2 arrows -->
+  <line x1="200" y1="125" x2="170" y2="220" stroke="#EE854A" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="160" y1="125" x2="720" y2="220" stroke="#EE854A" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="3,2"/>
+
+  <!-- pH arrows -->
+  <line x1="720" y1="125" x2="750" y2="220" stroke="#6ACC65" stroke-width="2" marker-end="url(#arrow_blue)"/>
+  <line x1="700" y1="125" x2="545" y2="220" stroke="#6ACC65" stroke-width="2" marker-end="url(#arrow_blue)" stroke-dasharray="4,2"/>
+
+  <!-- ========== Outcome boxes ========== -->
+  <rect x="150" y="380" width="260" height="80" rx="10" fill="#FFFFFF" stroke="#D62728" stroke-width="2"/>
+  <text x="280" y="408" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#D62728">Ca2+-Specific Response</text>
+  <text x="280" y="428" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">7,144 DEGs (CaOH2 vs NaOH)</text>
+  <text x="280" y="446" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">Only 126 shared with acid+Ca background</text>
+
+  <rect x="490" y="380" width="260" height="80" rx="10" fill="#FFFFFF" stroke="#6ACC65" stroke-width="2"/>
+  <text x="620" y="408" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#2A7A2A">Alkalinization Response</text>
+  <text x="620" y="428" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">7,476 DEGs (NaOH vs Ctrl)</text>
+  <text x="620" y="446" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">pH elevation dominant driver</text>
+
+  <!-- Arrows to outcomes -->
+  <line x1="338" y1="290" x2="290" y2="380" stroke="#888" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="138" y1="290" x2="230" y2="380" stroke="#888" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="538" y1="290" x2="560" y2="380" stroke="#888" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="750" y1="290" x2="670" y2="380" stroke="#888" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- ========== Key finding box ========== -->
+  <rect x="120" y="500" width="660" height="70" rx="10" fill="#FFF9C4" stroke="#F0A000" stroke-width="2"/>
+  <text x="450" y="527" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#6B4000">
+    Key Finding: Ca2+ exerts independent biological effects beyond pH elevation alone
+  </text>
+  <text x="450" y="548" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">
+    ECM remodeling and calcification pathways specifically activated by Ca2+,
+  </text>
+  <text x="450" y="565" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">
+    partially suppressed under CO2 acidification context (126 vs 7,144 DEGs)
+  </text>
+
+  <!-- Legend -->
+  <line x1="50" y1="540" x2="90" y2="540" stroke="#D62728" stroke-width="2.5"/>
+  <text x="95" y="544" font-family="Arial" font-size="10" fill="#333">Ca2+ effect</text>
+  <line x1="50" y1="558" x2="90" y2="558" stroke="#EE854A" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="95" y="562" font-family="Arial" font-size="10" fill="#333">Acidification</text>
+</svg>
